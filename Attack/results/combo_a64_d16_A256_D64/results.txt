@@ -1,0 +1,16 @@
+Combo: combo_a64_d16_A256_D64
+ADDR_SAMPLE_BITS=6, USE_STREAM_FOR_PSO=True
+PSO: particles=2000, iters=3000, options={'c1': 1.5, 'c2': 1.5, 'w': 0.7}
+True V parts: [2363279394319028499, 8308154130757172590, 6840016256055578665, 17095796565764444847]
+Rec  V parts: [2363279394327417106, 8308154130757164389, 6840016324775055401, 17095796565764444837]
+V bit differences: 9 / 256
+D bit differences (exact by bytes): 0 / 64
+Addr exact matches over 0..65535: 0/65536
+Index(low4) matches over 0..65535: 65536/65536
+Final Pearson (gold vs recovered stream on test set): 1.0
+Image NMSE: 0.0
+PSNR: inf
+SSIM: 1.0
+Exact byte matches in decoded: 8192 / 8192
+PSO best cost: 0.0009000000000000001
+Total runtime (seconds): 3264.769

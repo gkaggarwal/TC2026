@@ -1,0 +1,39 @@
+{
+  "combo": "combo_a32_d32_A128_D128",
+  "addr_width": 32,
+  "data_width": 32,
+  "TRNGA_BITS": 128,
+  "TRNGD_BITS": 128,
+  "V_true_parts": [
+    2204291347,
+    550243862,
+    3606691182,
+    1934392873
+  ],
+  "V_rec_parts": [
+    1399048147,
+    3368557590,
+    3236673870,
+    1397249865
+  ],
+  "v_bitdiff": 30,
+  "d_bitdiff": 22,
+  "addr_matches_sample": 0,
+  "idx_matches_sample": 8192,
+  "r_final": 0.999952195357807,
+  "nmse": 0.2789822273885044,
+  "psnr": 5.544234626509617,
+  "ssim": -0.001889026143566719,
+  "exact_matches": 26,
+  "pso_cost": 0.005247804642193006,
+  "pso_time_s": 96822.39583659172,
+  "psoparams": {
+    "particles": 6000,
+    "iters": 6500,
+    "options": {
+      "c1": 1.5,
+      "c2": 1.5,
+      "w": 0.7
+    }
+  }
+}
